@@ -2,9 +2,9 @@
 
 **A 5-joint R-P-R-R-R pick-and-place manipulator, designed and validated purely in simulation (Python)**
 
-▶️ **Video demonstration (YouTube):** [https://youtu.be/REPLACE_WITH_YOUR_VIDEO_ID](https://youtu.be/REPLACE_WITH_YOUR_VIDEO_ID)
+▶️ **Video demonstration (YouTube):https://youtu.be/uM8AMU27zGU?is=Azg7EHfCjFiOZOKE
 
-![Full pick-and-place task](images/task.png)
+
 
 ---
 
@@ -63,7 +63,6 @@ Aᵢ = Rot_z(θᵢ) · Trans_z(dᵢ) · Trans_x(aᵢ) · Rot_x(αᵢ)    (* = jo
 
 Forward kinematics: ⁰T₅ = A₁ A₂ A₃ A₄ A₅. These are the "Kinematic Parameters" input to the code (`DH_TABLE` in `robot.py`). Change a value there and the FK, IK, Jacobian, GUI and video all update.
 
-![D-H frames](images/frames.png)
 
 ## 3. Kinematics implemented
 
